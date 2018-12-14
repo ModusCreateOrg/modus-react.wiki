@@ -1,5 +1,3 @@
-# Modus React Architecture Charter
-
 Modus approach to enterprise React application architecture
 
 ### Content
