@@ -1,0 +1,3 @@
+Modus builds **stable**, **scalable**, **fast**, **dependable**, and **easy to maintain** web apps, no matter the technology used. Modus architects and engineers have identified architectural patterns that are proven to work well for projects of any size. 
+
+Key traits that....
